@@ -1,6 +1,6 @@
 cask "yetda" do
-  version "0.3.6"
-  sha256 "36ac6d83c11610676211da5d576f438fcc0c3e6dfea9b7636e8890e5a7932573"
+  version "0.3.7"
+  sha256 "add4d9be583da1ef6e22648a6809c12cd66dc67433f462ab5fe14dec4fccc242"
 
   url "https://github.com/woonmayer/homebrew-tap/releases/download/v#{version}/Yetda-#{version}.dmg"
   name "Yetda"
