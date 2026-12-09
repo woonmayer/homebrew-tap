@@ -1,6 +1,6 @@
 cask "yetda" do
-  version "0.3.8"
-  sha256 "cd590658b4b9e5f7b00d6115fe19042456f69b6625158f9a25f3a2ed4f8c552c"
+  version "0.3.9"
+  sha256 "3c73ca5d749e9a1c2f2ef895ac18c4f624dcefe61a111963cf631b06549b5f5a"
 
   url "https://github.com/woonmayer/homebrew-tap/releases/download/v#{version}/Yetda-#{version}.dmg"
   name "Yetda"
@@ -12,7 +12,7 @@ cask "yetda" do
     strategy :github_latest
   end
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "Yetda.app"
 
